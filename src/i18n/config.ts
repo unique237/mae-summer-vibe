@@ -6,7 +6,7 @@ const resources = {
   en: {
     translation: {
       // Header
-      "summer_vibe": "Summer Vibe: Maé's Stand",
+      "summer_vibe": "Summer Vibes: Maé's Stand",
       "menu": "Menu",
       "yaoundé_cameroon": "The National Museum, Yaoundé, Cameroon",
       
@@ -37,7 +37,7 @@ const resources = {
   fr: {
     translation: {
       // Header
-      "summer_vibe": "Summer Vibe: Stand de Maé",
+      "summer_vibe": "Summer Vibes : Stand de Maé",
       "menu": "Menu",
       "yaoundé_cameroon": "Musée Nationale, Yaoundé, Cameroun",
       

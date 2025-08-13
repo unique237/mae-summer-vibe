@@ -16,46 +16,46 @@ export interface MenuItem {
 export const menuItems: MenuItem[] = [
   // FOODS
   {
-    id: 'grilled-chicken',
+    id: 'burger-simple',
     name: {
-      en: 'Grilled Chicken',
-      fr: 'Poulet Grillé'
+      en: 'Burger',
+      fr: 'Burger'
     },
     description: {
-      en: 'Tender grilled chicken seasoned with local spices',
-      fr: 'Poulet grillé tendre assaisonné aux épices locales'
-    },
-    price: 2500,
-    category: 'FOODS',
-    image: 'https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=400'
-  },
-  {
-    id: 'jollof-rice',
-    name: {
-      en: 'Jollof Rice',
-      fr: 'Riz Jollof'
-    },
-    description: {
-      en: 'Authentic West African jollof rice with vegetables',
-      fr: 'Riz jollof authentique d\'Afrique de l\'Ouest aux légumes'
+      en: 'A simple burger',
+      fr: ' Un burger simple'
     },
     price: 1500,
     category: 'FOODS',
-    image: 'https://images.pexels.com/photos/8879227/pexels-photo-8879227.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://cmx.weightwatchers.com/assets-proxy/weight-watchers/image/upload/v1594406683/visitor-site/prod/ca/burgers_masthead_xtkxft'
   },
   {
-    id: 'grilled-fish',
+    id: 'burger-fries',
     name: {
-      en: 'Grilled Fish',
-      fr: 'Poisson Grillé'
+      en: 'Burger with Fries',
+      fr: 'Burger avec Frites'
     },
     description: {
-      en: 'Fresh fish grilled to perfection with herbs',
-      fr: 'Poisson frais grillé à la perfection aux herbes'
+      en: ' A burger with fries',
+      fr: ' Un burger avec frites'
     },
-    price: 3000,
+    price: 2000,
     category: 'FOODS',
-    image: 'https://images.pexels.com/photos/725991/pexels-photo-725991.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://connect.regencycenters.com/hubfs/blog-files/burger-fries_shutterstock_169468583.jpg'
+  },
+  {
+    id: 'fries',
+    name: {
+      en: ' Portion of Potato Fries',
+      fr: 'Portion de Frites de Pommes de Terre'
+    },
+    description: {
+      en: ' A portion of potato fries ',
+      fr: ' Une portion de frites de pommes de terre'
+    },
+    price: 500,
+    category: 'FOODS',
+    image: 'https://moogys.fr/wp-content/uploads/2021/04/frites.png'
   },
   {
     id: 'plantain',
@@ -69,106 +69,107 @@ export const menuItems: MenuItem[] = [
     },
     price: 500,
     category: 'FOODS',
-    image: 'https://images.pexels.com/photos/5848912/pexels-photo-5848912.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://www.simplyrecipes.com/thmb/EOMPaYatIY67uFqUXTedXJoCFic=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Maduros-Serp-LEAD-Overhead-Vertical-61b72217c65b46108a09b649b7c28ae0.jpg'
   },
   {
-    id: 'ndole',
+    id: 'chicken',
     name: {
-      en: 'Ndolé',
-      fr: 'Ndolé'
+      en: 'Chicken',
+      fr: 'Poulet'
     },
     description: {
-      en: 'Traditional Cameroonian stew with bitterleaf and peanuts',
-      fr: 'Ragoût traditionnel camerounais aux feuilles amères et arachides'
+      en: ' Grilled chicken',
+      fr: ' Poulet grille'
     },
     price: 2000,
     category: 'FOODS',
-    image: 'https://www.chefspencil.com/wp-content/uploads/Ndole-1.jpg.webp'
+    image: 'https://i.ytimg.com/vi/pE0X7iRJR8Q/maxresdefault.jpg'
+  },
+  {
+    id: 'pork-skewers',
+    name: {
+      en: 'Pork Skewers',
+      fr: 'Brochettes de Porcs'
+    },
+    description: {
+      en: 'Grilled pork skewers',
+      fr: ' Brochettes de porcs grille'
+    },
+    price: 300,
+    category: 'FOODS',
+    image: 'https://www.toques2cuisine.com/wp-content/uploads/2016/05/BROCHETTES-DE-PORC-AU-CHORIZO-656.jpg'
   },
   {
     id: 'meat-skewers',
     name: {
       en: 'Meat Skewers',
-      fr: 'Brochettes de Viande'
+      fr: 'Brochettes de Viande de Bœuf'
     },
     description: {
-      en: 'Juicy beef skewers marinated in spicy sauce',
-      fr: 'Brochettes de bœuf juteuses marinées dans une sauce épicée'
+      en: ' Grilled meat stewers',
+      fr: ' Brochettes de viande de bœuf grille'
     },
-    price: 1800,
+    price: 200,
     category: 'FOODS',
-    image: 'https://images.pexels.com/photos/5474640/pexels-photo-5474640.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://www.platetrecette.fr/wp-content/uploads/2022/05/Brochettes-de-viande-et-legumes-au-four.jpg'
   },
+    
   // DRINKS
   {
-    id: 'palm-wine',
+    id: 'manyan',
     name: {
-      en: 'Palm Wine',
-      fr: 'Vin de Palme'
+      en: 'Manyan',
+      fr: 'Manyan'
     },
     description: {
-      en: 'Fresh traditional palm wine, naturally fermented',
-      fr: 'Vin de palme traditionnel frais, fermenté naturellement'
+      en: '',
+      fr: ''
     },
-    price: 800,
+    price: 1000,
     category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/338713/pexels-photo-338713.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://tse4.mm.bing.net/th/id/OIP.Y-C0PVKAGtGmhRKlBMpj9wHaFj?pid=Api&P=0&h=180'
   },
   {
-    id: 'ginger-beer',
+    id: 'booster',
     name: {
-      en: 'Ginger Beer',
-      fr: 'Bière de Gingembre'
+      en: 'Booster',
+      fr: 'Booster '
     },
     description: {
-      en: 'Spicy homemade ginger beer, refreshing and natural',
-      fr: 'Bière de gingembre maison épicée, rafraîchissante et naturelle'
+      en: '',
+      fr: ''
+    },
+    price: 1000,
+    category: 'DRINKS',
+    image: 'https://tse4.mm.bing.net/th/id/OIP.gMomCkZjgDQ6LZPNdr2u_gHaHa?pid=Api&P=0&h=180'
+  },
+  {
+    id: 'vody',
+    name: {
+      en: 'Vody',
+      fr: 'Vody'
+    },
+    description: {
+      en: '',
+      fr: ''
+    },
+    price: 1000,
+    category: 'DRINKS',
+    image: 'https://tse2.mm.bing.net/th/id/OIP.jizaktx44iLBDc46fRRBegHaHa?pid=Api&P=0&h=180'
+  },
+  {
+    id: 'sprite',
+    name: {
+      en: 'Sprite',
+      fr: 'Sprite'
+    },
+    description: {
+      en: '',
+      fr: ''
     },
     price: 600,
     category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=400'
-  },
-  {
-    id: 'bissap',
-    name: {
-      en: 'Bissap Juice',
-      fr: 'Jus de Bissap'
-    },
-    description: {
-      en: 'Refreshing hibiscus flower drink with natural sweeteners',
-      fr: 'Boisson rafraîchissante à la fleur d\'hibiscus avec édulcorants naturels'
-    },
-    price: 500,
-    category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/1283219/pexels-photo-1283219.jpeg?auto=compress&cs=tinysrgb&w=400'
-  },
-  {
-    id: 'coconut-water',
-    name: {
-      en: 'Fresh Coconut Water',
-      fr: 'Eau de Coco Fraîche'
-    },
-    description: {
-      en: 'Pure coconut water straight from fresh coconuts',
-      fr: 'Eau de coco pure directement des noix de coco fraîches'
-    },
-    price: 700,
-    category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/1274568/pexels-photo-1274568.jpeg?auto=compress&cs=tinysrgb&w=400'
-  },
-  {
-    id: 'fruit-cocktail',
-    name: {
-      en: 'Tropical Fruit Cocktail',
-      fr: 'Cocktail de Fruits Tropicaux'
-    },
-    description: {
-      en: 'Mixed tropical fruits blended into a refreshing drink',
-      fr: 'Fruits tropicaux mélangés en boisson rafraîchissante'
-    },
-    price: 900,
-    category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/1843297/pexels-photo-1843297.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://tse4.mm.bing.net/th/id/OIP.PzaLSI3tImpoZ7pNm4gZFQHaHa?pid=Api&P=0&h=180'
   },
   {
     id: 'mineral-water',
@@ -177,11 +178,11 @@ export const menuItems: MenuItem[] = [
       fr: 'Eau Minérale'
     },
     description: {
-      en: 'Cold bottled mineral water',
-      fr: 'Eau minérale en bouteille froide'
+      en: '',
+      fr: ''
     },
-    price: 300,
+    price: 500,
     category: 'DRINKS',
-    image: 'https://images.pexels.com/photos/1000084/pexels-photo-1000084.jpeg?auto=compress&cs=tinysrgb&w=400'
+    image: 'https://tse2.mm.bing.net/th/id/OIP.R_ZidzAjfajfmQWBw0ubyQHaHa?pid=Api&P=0&h=180'
   }
 ];
